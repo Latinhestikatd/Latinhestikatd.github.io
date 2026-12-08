@@ -1,8 +1,8 @@
-const button = document.getElementById("helloButton");
-const intro = document.getElementById("introduction");
+const button = document.getElementById('helloButton');
+const intro = document.getElementById('introduction');
 
-const saytThanks = function(){
-    intro.textContent = "hello! Thanks for visiting my pager!";
+const sayThanks = function() {
+    intro.textContent = "hello! Thanks for visiting my page!";
 }
 
-button.addEventListener("click,sayThanks");
+button.addEventListener('click', sayThanks);
